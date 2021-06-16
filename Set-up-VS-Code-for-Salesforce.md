@@ -14,4 +14,6 @@ log in and allow access
 
 ## Step 3: Retrieve data
 open folder 'manifest'  
+open package.xml
+add section to retrieve customobjects type block with <name>customobject</name>
 right click 'package.xml' and select 'SFDX: Retrieve Source in Manifest from Org'  
